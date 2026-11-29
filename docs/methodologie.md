@@ -1,16 +1,10 @@
 [← Terug naar hoofdpagina](../README.md)
 # Methodologie
-Max 400 woorden.   
-Beschrijf je methodologie (voor sem 1, enkel SEM1, zie les methodologie).    
+Als leidraad voor dit ontwerpproces is gekozen voor het "Triple Diamond"-model. Dit model doorloopt drie fasen: discover, define en develop.
 
-![tijdlijn](<../img/triple_diamond_ontwerpproces_(SEM 1).png>)
+![tijdlijn](<../img/triple_diamond_ontwerpproces_(SEM 1).png>)   
 
-Maak hierbij gebruik van een zelf gemaakte afbeelding om je tijdlijn weer te geven. Besteed hier voldoende aandacht aan. Dit is de kapstok van je project.   
-
-Op deze tijdlijn moeten minimaal
-1. een *tijdsindicatie* te zien zijn (e.g. maanden of kwartalen),
-2. moeten *fasen* te zien zijn (gekoppeld aan doelstellingen van die fase, wat je wilde bereiken)  en
-3. moeten *activiteiten* te zien zijn (uitgevoerde *analyses* en *onderzoeksmethoden*, inclusief N voor de steekproefgrootte, vb. *user testing (N=5)* wanneer je een test uitvoerde bij 5 personen).
+De eerste fase die werd doorlopen is de discover-fase. Hierbij is het doel om de probleemruimte in kaart te brengen en op basis hiervan een probleem te identificeren. Het probleem wordt onderzocht via verschillende methoden. Er werd begonnen met een literatuurstudie (N=5) en benchmarking (N=10). Vervolgens werden op basis van deze inzichten interviews uitgevoerd met zorgpersoneel en familie van mensen met dementie.
 
 Bekijk zeker ook eens [voorbeelden van eerdere jaren](https://github.com/basbaccarne/human-centered-design) 
 (voor SEM1 betreft dit uiteraard slechts de helft van deze visualisaties). We bouwen hier in het tweede semester op verder.   
