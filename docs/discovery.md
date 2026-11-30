@@ -13,7 +13,18 @@ Naast de persoon met dementie betrekken we hierbij ook de familie en het zorgper
 **3. Interviews (N=3)**: Aan de hand van interviews met twee famileleden (elk betrokken bij een andere gradatie van dementie) en een zorgkundige, onderzochten we de impact van dementie en hoe hiermee wordt omgegaan.
 
 ## Resultaten
-Rapporteer over de resultaten (incl. foto's, quotes, analyseframeworks, ...) (link door naar het rapport voor meer detail).
+**1. Literatuurstudie (N=5)**: Dementie tast naast het geheugen ook taal, oriëntatie en herkenning aan, wat dagelijkse handelingen en communicatie bemoeilijkt. De prikkelgevoeligheid verschilt daarbij sterk per persoon, waardoor een rustige omgeving en aandacht voor individuele noden essentieel zijn. Muziek kan bovendien helpen om herinneringen op te roepen en onrust te verminderen.
+
+!! design requirements aanvullen !!
+
+**2. Benchmarking (N=10)**: Een herkenbare vormgeving en een beperkt aantal handelingen bevorderen de toegankelijkheid en het zelfdstandig gebruik van technologie. Sociaal contact hoeft bovendien niet verbaal te zijn; ook beelden, geluiden en aanrakingen kunnen verbinding stimuleren. Gezien de uiteenlopende cognitieve en fysieke mogelijkheden is een flexibele aanapk vereist, waarbij een overmaat aan prikkels vermeden moet worden om onrust te voorkomen.
+
+Volgende tabel toont de meest interessante benchmarks:
+
+!! tabel maken !!
+
+**3. Interviews (N=3)**: Omdat het kortetermijngeheugen achteruitgaat en diepe gesprekken moeilijk worden, verloopt conctact vooral non-verbaal en kort. Wanneer de avondstructuur wegvalt  of moderne apparaten met te veel knoppen voor frustratie zorgen, ontstaat er snel onrust. Ook vragen bewoners uit zelfstandigheidsdrang liever geen hulp. Afleiding, muziek en geruststellende stemmen bieden dan het meeste houvast.
+
 ## Conclusies & implicaties
 Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).
 
