@@ -8,12 +8,6 @@ De eerste fase die werd doorlopen is de discover-fase. Hierbij is het doel om de
 
 Vervolgens vond de define-fase plaats. In deze fase wordt overgegaan van de probleemruimte naar de oplossingsruimte. Hierbij ligt de klemtoon op het valideren van het concept en "designing the right thing". Dit gebeurd op basis van "quick-and dirty" prototypes in verschillende waves (N=2). 
 
-Tijdens de **eerste wave** wordt enerzijds de onderzocht welke invulling van de display het meest geschikt is, aan de hand van een gebruikerstest en een evaluatie met de familie. Daarnaast wordt met het zorgpersoneel een apart feedbacksysteem getest om te door te geven of de bewoner een goede dag heeft. De inzichten hiervan worden geïntegreerd  in de **tweede wave**. In deze fase worden verschillende vormvarianten geëvalueerd, opnieuw via een gebruikerstest en evaluatie met de familie. Op basis van de testen wordt het concept verder uitgewerkt.
-
-Bekijk zeker ook eens [voorbeelden van eerdere jaren](https://github.com/basbaccarne/human-centered-design) 
-(voor SEM1 betreft dit uiteraard slechts de helft van deze visualisaties). We bouwen hier in het tweede semester op verder.   
-
-
-Neem hier ook een tijdlijn in op waarin we de evoluties van de prototypes kunnen zien.   
+Tijdens de **eerste wave** wordt enerzijds de onderzocht welke invulling van de display het meest geschikt is, aan de hand van een gebruikerstest en een evaluatie met de familie. Daarnaast wordt met het zorgpersoneel een apart feedbacksysteem getest om te door te geven of de bewoner een goede dag heeft. De inzichten hiervan worden geïntegreerd  in de **tweede wave**. In deze fase worden verschillende vormvarianten geëvalueerd, opnieuw via een gebruikerstest en evaluatie met de familie. Op basis van de testen wordt het concept verder uitgewerkt.  
 
 [← Introductie](introductie.md) · [Discovery →](discovery.md)   
