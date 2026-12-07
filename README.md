@@ -11,6 +11,13 @@
 ## Samenvatting
 Mensen met dementie die in een woonzorgcentrum verblijven, voelen zich soms eenzaam wanneer familie niet op bezoek kan komen. En door de moeilijkheden die gepaard gaan met dementie, waaronder cognitieve en fysieke veranderingen, wordt het bovendien moeilijker om gebruik te maken van hedendaagse communicatiemiddelen. Hierdoor kunnen die kleine momenten van verbondenheid, zoals een vertrouwde stem horen of een herkenbaar gezicht terugzien, verloren gaan. Ook voor familieleden is het niet altijd evident om betrokken te blijven bij het dagelijkse leven van hun naaste. Daarom biedt deze *Dementieradio* een oplossing; het past technologie toe om de afstand tussen mensen met dementie en de niet fysiek aanwezige familie te overbruggen. 
 
+Deze *Dementieradio* helpt mensen met dementie op een eenvoudige en autonome manier in contact te brengen met hun familie. Via een bijbehorende app kunnen zij namelijk vanop afstand persoonlijke boodschappen inspreken, foto's en video's doorsturen, en zelfs favoriete muziek laten afspelen. Om te vermijden dat een boodschap gemist wordt, kan een tijdszone ingesteld worden, en wordt er gewerkt met een sensor, die de bewoner detecteert. 
+
+Het onderzoek werd uitgevoerd op basis van het Triple Diamond-model. Dit stappenplan bestaat uit vier delen; *Discover, Define, Develop en Delivery.* 
+Gedurende het eerste semester werden *Discover* en *Define* uitgewerkt. Eerst werd gebruikgemaakt van benchmarking en literatuuronderzoek. Daarna werden testwaves uitgevoerd aan de hand van low-fidelity prototypes. Terwijl werden steeds interviews en gebruikerstesten uitgevoerd, om genoeg feedback te kunnen ontvangen van de doelgroep en omgeving. Het doel was hierbij om een duidelijk overzicht te maken van de wensen van de doelgroep, en een duidelijk fysiek ontwerp te creëren als basis voor volgende interviews en bevindingen. 
+
+
+ 
 
 Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
 (in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)   
