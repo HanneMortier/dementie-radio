@@ -21,7 +21,12 @@ Naast de persoon met dementie betrekken we hierbij ook de familie en het zorgper
 
 Volgende tabel toont de meest interessante benchmarks:
 
-!! tabel maken !!
+|Nr.|Naam|functie|positief|negatief|bron|
+|:---|:---|:---|:---|:---|:---:|
+|1|LivingMoments|systeem waarmee familieleden foto's en warme boodschappen kunnen opsturen, die bij de persoon met dementie worden afgedrukt en tot leven worden gebracht|verbinding tussen familie en persoon met dementie|veel (sub)menu's|[LivingMoments](https://dl.acm.org/doi/abs/10.1145/3491102.3517430)|
+|2|CRDL|instrument dat aanraking tussen mensen omzet in geluiden|verplicht mensen samen om te komen|werking is niet intuïtief|[CRDL](https://www.crdl.com/nl/home-nl/)|
+|3|Enabot|vanop afstand bestuurbare robot waarmee je kan praten|beheer gebeurt volledig door familie|onherkenbaarheid kan onrust veroorzaken|[Enabot](https://www.enabot.com/)|
+|4|Tovertafel|interactief projectiesysteem met spelletjes|aanpasbaar aan capaciteiten van gebruiker|begeleiding noodzakelijk|[tovertafel](https://www.tover.care/be-nl/)|
 
 **3. Interviews (N=3)**: Omdat het kortetermijngeheugen achteruitgaat en diepe gesprekken moeilijk worden, verloopt conctact vooral non-verbaal en kort. Wanneer de avondstructuur wegvalt  of moderne apparaten met te veel knoppen voor frustratie zorgen, ontstaat er snel onrust. Ook vragen bewoners uit zelfstandigheidsdrang liever geen hulp. Afleiding, muziek en geruststellende stemmen bieden dan het meeste houvast.
 
