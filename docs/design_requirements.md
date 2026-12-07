@@ -9,6 +9,8 @@
 |**Discovery**|
 |1.1|Het product moet volledig autonoom werken, met rustige audiovisuele ondersteuning.|[Discovery](discovery.md)||
 |1.2|Het product heeft een herkenbare vormgeving met non-verbale communicatie.|[Discovery](discovery.md)||
+|1.3|Het product bevat geen knoppen, zodat zelfstandigheid wordt behouden zonder frustraties.|[Discovery](discovery.md)||
+|1.4|Geruststellende stemmen en muziek om onrust weg te nemen.|[Discovery](discovery.md)||
 |**Definition**|
 |2.1||[Definition](definition.md)||
 
