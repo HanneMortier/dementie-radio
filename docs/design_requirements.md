@@ -6,7 +6,8 @@
 **⭐ Key Succes Criteria**
 |ID|Criterium|Source|Status|
 |:---|:---|:---|:---:|
-|1.1|Het product ... |[1.1 Expert interview](url)|❌|
+|**Discovery**|
+|1.1|Het product moet volledig autonoom werken, met rustige audiovisuele ondersteuning.|[Discovery](discovery.md)||
 |1.2|De gebruiker kan ... |[2.1 User test](url)|⚠️|
 
 **Functies**
