@@ -17,7 +17,7 @@ Naast de persoon met dementie betrekken we hierbij ook de familie en het zorgper
 
 >[!IMPORTANT] 
 > Design Requirements:
-> - D2.1 Het product moet volledig autonoom werken, met rustige audiovisuele ondersteuning.
+> - D1.1 Het product moet volledig autonoom werken, met rustige audiovisuele ondersteuning.
 
 **2. Benchmarking (N=10)**: Een herkenbare vormgeving en een beperkt aantal handelingen bevorderen de toegankelijkheid en het zelfdstandig gebruik van technologie. Sociaal contact hoeft bovendien niet verbaal te zijn; ook beelden, geluiden en aanrakingen kunnen verbinding stimuleren. Gezien de uiteenlopende cognitieve en fysieke mogelijkheden is een flexibele aanapk vereist, waarbij een overmaat aan prikkels vermeden moet worden om onrust te voorkomen.
 
