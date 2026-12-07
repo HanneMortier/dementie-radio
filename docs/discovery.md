@@ -36,6 +36,11 @@ Volgende tabel toont de meest interessante benchmarks:
 
 **3. Interviews (N=3)**: Omdat het kortetermijngeheugen achteruitgaat en diepe gesprekken moeilijk worden, verloopt conctact vooral non-verbaal en kort. Wanneer de avondstructuur wegvalt  of moderne apparaten met te veel knoppen voor frustratie zorgen, ontstaat er snel onrust. Ook vragen bewoners uit zelfstandigheidsdrang liever geen hulp. Afleiding, muziek en geruststellende stemmen bieden dan het meeste houvast.
 
+>[!IMPORTANT] 
+> Design Requirements:
+> - D1.3 Het product bevat geen knoppen, zodat zelfstandigheid wordt behouden zonder frustraties.
+> - D1.4 Geruststellende stemmen en muziek om onrust weg te nemen.
+
 ## Conclusies & implicaties
 Definieer de belangrijkste designbeslissingen. Leg de link met de [design requirements](design_requirements.md).
 
