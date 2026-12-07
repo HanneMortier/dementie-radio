@@ -8,7 +8,7 @@
 |:---|:---|:---|:---:|
 |**Discovery**|
 |1.1|Het product moet volledig autonoom werken, met rustige audiovisuele ondersteuning.|[Discovery](discovery.md)||
-|1.2|De gebruiker kan ... |[2.1 User test](url)|⚠️|
+|1.2|Het product heeft een herkenbare vormgeving met non-verbale communicatie.|[Discovery](discovery.md)||
 
 **Functies**
 |ID|Design Requirement|Source|Status|
