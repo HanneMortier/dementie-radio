@@ -9,6 +9,8 @@
 |**Discovery**|
 |1.1|Het product moet volledig autonoom werken, met rustige audiovisuele ondersteuning.|[Discovery](discovery.md)||
 |1.2|Het product heeft een herkenbare vormgeving met non-verbale communicatie.|[Discovery](discovery.md)||
+|**Definition**|
+|2.1||[Definition](definition.md)||
 
 **Functies**
 |ID|Design Requirement|Source|Status|
