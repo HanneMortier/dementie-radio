@@ -16,6 +16,10 @@ Deze *Dementieradio* helpt mensen met dementie op een eenvoudige en autonome man
 Het onderzoek werd uitgevoerd op basis van het Triple Diamond-model. Dit stappenplan bestaat uit vier delen; *Discover, Define, Develop en Delivery.* 
 Gedurende het eerste semester werden *Discover* en *Define* uitgewerkt. Eerst werd gebruikgemaakt van benchmarking en literatuuronderzoek. Daarna werden testwaves uitgevoerd aan de hand van low-fidelity prototypes. Terwijl werden steeds interviews en gebruikerstesten uitgevoerd, om genoeg feedback te kunnen ontvangen van de doelgroep en omgeving. Het doel was hierbij om een duidelijk overzicht te maken van de wensen van de doelgroep, en een duidelijk fysiek ontwerp te creëren als basis voor volgende interviews en bevindingen. 
 
+Tijdens de eerste wave werden interviews (N=5) afgenomen, waarbij onderzocht werd welk soort displayinvulling het meest bijdraagt tot herkenning, comfort en verbondenheid. Daarnaast werd gevraagd aan 
+Terwijl werden steeds interviews en gebruikerstesten uitgevoerd, om genoeg feedback te kunnen ontvangen van zowel de doelgroep als de omgeving. Het doel hierbij was om een duidelijk overzicht te maken van de verschillende functies en mogelijkheden. Daarnaast werd een eerste beeld gemaakt van hoe het product er ongeveer uit zal zien. Dit kan als basis dienen tijdens volgende interviews, testen en bevindingen, en het helpt mensen zich iets voor te stellen bij het concept. 
+
+
 
  
 
