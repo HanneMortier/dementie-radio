@@ -30,6 +30,10 @@ Volgende tabel toont de meest interessante benchmarks:
 |3|Enabot|vanop afstand bestuurbare robot waarmee je kan praten|beheer gebeurt volledig door familie|onherkenbaarheid kan onrust veroorzaken|[Enabot](https://www.enabot.com/)|
 |4|Tovertafel|interactief projectiesysteem met spelletjes|aanpasbaar aan capaciteiten van gebruiker|begeleiding noodzakelijk|[tovertafel](https://www.tover.care/be-nl/)|
 
+>[!IMPORTANT] 
+> Design Requirements:
+> - D1.2 Het product heeft een herkenbare vormgeving met non-verbale communicatie.
+
 **3. Interviews (N=3)**: Omdat het kortetermijngeheugen achteruitgaat en diepe gesprekken moeilijk worden, verloopt conctact vooral non-verbaal en kort. Wanneer de avondstructuur wegvalt  of moderne apparaten met te veel knoppen voor frustratie zorgen, ontstaat er snel onrust. Ook vragen bewoners uit zelfstandigheidsdrang liever geen hulp. Afleiding, muziek en geruststellende stemmen bieden dan het meeste houvast.
 
 ## Conclusies & implicaties
