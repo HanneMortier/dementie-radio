@@ -9,6 +9,9 @@
 
 
 ## Samenvatting
+Mensen met dementie die in een woonzorgcentrum verblijven, voelen zich soms eenzaam wanneer familie niet op bezoek kan komen. En door de moeilijkheden die gepaard gaan met dementie, waaronder cognitieve en fysieke veranderingen, wordt het bovendien moeilijker om gebruik te maken van hedendaagse communicatiemiddelen. Hierdoor kunnen die kleine momenten van verbondenheid, zoals een vertrouwde stem horen of een herkenbaar gezicht terugzien, verloren gaan. Ook voor familieleden is het niet altijd evident om betrokken te blijven bij het dagelijkse leven van hun naaste. Daarom biedt deze *Dementieradio* een oplossing; het past technologie toe om de afstand tussen mensen met dementie en de niet fysiek aanwezige familie te overbruggen. 
+
+
 Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
 (in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)   
 

@@ -7,12 +7,14 @@ Maak voldoende gebruik van schematische/grafische weergaves en tabellen.
 In deze fase onderzoeken we hoe we het gekozen idee uit de discovery-fase kunnen uitwerken tot een concreet concept. Het doel is een product te ontwikkelen dat bewoners met dementie in een woonzorgcentrum verbindt met hun familie op momenten dat zijn niet fysiek bij elkaar kunnen zijn. Hierbij zoeken we antwoorden op volgende vragen:
 
 - Hoe reageren mensen met dementie op diverse externe prikkels?
+- Hoe kan een ingesproken boodschap het best overgedragen worden bij mensen met dementie? 
 - ...
 ## Materiaal & methoden
 Hoe onderzocht je dit? Wees volledig.  
 Leg uit en toon welke prototypes gemaakt werden en hoe deze helpen om de onderzoeksvragen te beantwoorden (benoemen wat je aftoetst & link naar design requirements).   
 Leg uit welke testen werden uitgevoerd.   
 Link naar je volledige protocol voor meer informatie.
+Om de vernoemde onderzoeksvragen te kunnen beantwoorden, werden verschillende prototypes gemaakt. Gedurende de eerste wave werd vooral gepolst naar de visie, ideeën en reacties op het eerste ontwerp. Ook werd een display voorgesteld, met foto's en een mogelijke planning. Daarnaast werd rekening gehouden met het zorgpersoneel en hun eventuele wensen. Tijdens wave 2 werden mogelijke producten voorgesteld, waarop het ontwerp gebaseerd kan worden. Hierbij werd gebruikgemaakt van standaard interfaces, een LED-strip en een ingesproken boodschap.  
 ## Resultaten
 Rapporteer over de resultaten (incl. foto's, quotes, analyseframeworks, ...).   
 Link naar je volledige rapport voor meer informatie.
