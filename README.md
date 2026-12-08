@@ -9,25 +9,18 @@
 
 
 ## Samenvatting
-Mensen met dementie die in een woonzorgcentrum verblijven, voelen zich soms eenzaam wanneer familie niet op bezoek kan komen. En door de moeilijkheden die gepaard gaan met dementie, waaronder cognitieve en fysieke veranderingen, wordt het bovendien moeilijker om gebruik te maken van hedendaagse communicatiemiddelen. Hierdoor kunnen die kleine momenten van verbondenheid, zoals een vertrouwde stem horen of een herkenbaar gezicht terugzien, verloren gaan. Ook voor familieleden is het niet altijd evident om betrokken te blijven bij het dagelijkse leven van hun naaste. Daarom biedt deze *Dementieradio* een oplossing; het past technologie toe om de afstand tussen mensen met dementie en de niet fysiek aanwezige familie te overbruggen. 
+Mensen met dementie die in een woonzorgcentrum verblijven, voelen zich soms eenzaam wanneer familie niet op bezoek kan komen. En door de moeilijkheden die gepaard gaan met dementie, waaronder cognitieve en fysieke veranderingen, wordt het bovendien minder vanzelfsprekend om gebruik te maken van hedendaagse communicatiemiddelen. Hierdoor kunnen die kleine momenten van verbondenheid, zoals een vertrouwde stem horen of een herkenbaar gezicht terugzien, verloren gaan. Ook voor familieleden is het niet altijd evident om betrokken te blijven bij het dagelijkse leven van hun naaste. Daarom biedt deze *Dementieradio* een oplossing; het past technologie toe om de afstand tussen mensen met dementie en de niet fysiek aanwezige familie te overbruggen. 
 
 De *Dementieradio* helpt mensen met dementie op een eenvoudige en autonome manier in contact te brengen met hun familie. Via een bijbehorende app kan familie namelijk vanop afstand persoonlijke boodschappen inspreken, foto's en video's doorsturen, en zelfs favoriete muziek laten afspelen. Om te vermijden dat een boodschap gemist wordt, kan een tijdszone ingesteld worden, en wordt er gewerkt met een sensor, die de bewoner detecteert. 
 
 Het onderzoek werd uitgevoerd op basis van het Triple Diamond-model. Dit stappenplan bestaat uit vier delen; *Discover, Define, Develop* en *Deliver.* Gedurende het eerste semester werden *Discover* en *Define* uitgewerkt. Eerst werd gebruikgemaakt van benchmarking en literatuuronderzoek. Daarna werden twee testwaves uitgevoerd aan de hand van low fidelity prototypes. 
 
 Uit de gebruikerstesten tijdens de eerste wave (N=5) bleek de display een goed idee te zijn, maar het moet groter; sommigen hadden moeite om het te lezen, of het trok te weinig aandacht. Daarnaast wist het zorgpersoneel ons te vertellen dat het geven van feedback niet zorgde voor extra werklast. 
-Interviews uit wave twee (N=3) gaven mee dat het product in de vorm van een oude radio of fotokader het beste idee waren. De lichtbron mag licht pulseren bij een aankomende boodschap, en de kleur is best aanpasbaar naar persoonlijke voorkeur. Een herkenbaar deuntje aan het begin van elke boodschap blijkt ook een goed idee te zijn. 
+Interviews uit wave twee (N=3) gaven mee dat het product in de vorm van een oude radio of fotokader het beste idee was. De lichtbron mag licht pulseren bij een aankomende boodschap, en de kleur is best aanpasbaar naar persoonlijke voorkeur. Een herkenbaar deuntje aan het begin van elke boodschap blijkt ook een goed idee te zijn. 
 Aan de hand van deze bevindingen werd een eerste high fidelity prototype ontworpen, die dient als basis tijdens de volgende stappen in het ontwerpproces. 
 
 
 
-
-Max 500 woorden. Beschrijf je project in het kort, waarbij je deze vragen zeker beantwoordt:   
-(in deze samenvatting moet een lezer de essentie meekrijgen van de volledige GitHub zonder deze te moeten lezen)   
-
-- Wat is het probleem? (cfr. 'wie heeft welk probleem?').
-- Hoe heb je dit onderzocht? Hoe zag jouw proces eruit om tot een oplossing te komen? Als je onderzoeksmethoden vermeldt, geef ook altijd de steekproefgrootte mee (vb. *"Op basis van contextual inquiries (N=5) werden nachtelijke patronen en de emotionele beleving onderzocht."*)
-- Wat is/doet/belooft jouw oplossing en hoe lost jouw oplossing het probleem op? Zorg dat een leek begrijpt wat je product is en welke functies het heeft (hoe maakt houw product de value promise waar?).
 - Geannoteerde hero sketches/renders/images, zoals bijvoorbeeld.
 <p align="center">
   <img src="img/hero_example.png" width="100%">
