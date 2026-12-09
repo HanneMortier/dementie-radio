@@ -8,6 +8,8 @@ Vervolgens vond de define-fase plaats. In deze fase wordt overgegaan van de prob
 
 Tijdens de eerste wave wordt enerzijds de onderzocht welke invulling van de display het meest geschikt is, via Wizard-of-Oz-testing (N=2) en een evaluatie met de familie. Daarnaast wordt met het zorgpersoneel een apart feedbacksysteem getest om te door te geven of de bewoner een goede dag heeft. De inzichten hiervan worden geïntegreerd  in de tweede wave. In deze fase worden verschillende vormvarianten geëvalueerd, opnieuw via een gebruikerstest (N=5) en evaluatie met de familie. Op basis van de testen wordt het concept verder uitgewerkt.
 
-![tijdlijn](<../img/triple_diamond_ontwerpproces_(SEM 1).png>)   
+<p align="center">
+    <img src="../img/triple_diamond_ontwerpproces_(SEM 1).png" alt="tijdlijn" width="100%">
+</p>  
 
 [← Introductie](introductie.md) · [Discovery →](discovery.md)   
