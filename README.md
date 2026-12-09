@@ -15,8 +15,12 @@ De *Dementieradio* helpt mensen met dementie op een eenvoudige en autonome manie
 
 Het onderzoek werd uitgevoerd op basis van het Triple Diamond-model. Dit stappenplan bestaat uit vier delen; *Discover, Define, Develop* en *Deliver.* Gedurende het eerste semester werden *Discover* en *Define* uitgewerkt. Eerst werd gebruikgemaakt van benchmarking en literatuuronderzoek. Daarna werden twee testwaves uitgevoerd aan de hand van low fidelity prototypes. 
 
-Uit de gebruikerstesten tijdens de eerste wave (N=5) bleek de display een goed idee te zijn, maar het moet groter; sommigen hadden moeite om het te lezen, of het trok te weinig aandacht. Daarnaast wist het zorgpersoneel ons te vertellen dat het geven van feedback niet zorgde voor extra werklast. 
-Interviews uit wave twee (N=3) gaven mee dat het product in de vorm van een oude radio of fotokader het beste idee was. De lichtbron mag licht pulseren bij een aankomende boodschap, en de kleur is best aanpasbaar naar persoonlijke voorkeur. Een herkenbaar deuntje aan het begin van elke boodschap blijkt ook een goed idee te zijn. 
+Tijdens de eerste testwave werden interviews (N=5) uitgevoerd, waarbij gepolst werd naar het gebruik van een interface, en hoe deze er mogelijk uit kan zien. Ook werd gevraagd aan het zorgpersoneel naar hun mogelijkheid tot het geven van feedback. 
+
+Bij de gebruikerstesten uit wave twee (N=3) 
+
+
+gaven mee dat het product in de vorm van een oude radio of fotokader het beste idee was. De lichtbron mag licht pulseren bij een aankomende boodschap, en de kleur is best aanpasbaar naar persoonlijke voorkeur. Een herkenbaar deuntje aan het begin van elke boodschap blijkt ook een goed idee te zijn. 
 Aan de hand van deze bevindingen werd een eerste high fidelity prototype ontworpen, die dient als basis tijdens de volgende stappen in het ontwerpproces. 
 
 
