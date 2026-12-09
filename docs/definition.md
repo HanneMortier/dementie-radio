@@ -14,7 +14,9 @@ In deze fase onderzoeken we hoe we het gekozen idee uit de discovery-fase kunnen
 - ???
 ## Materiaal & methoden
 Allereerst werd een storyboard gemaakt. Aan de hand van een visualisatie van mogelijke interacties tussen de persoon met dementie, hun familie en de *Dementieradio*, wordt het gebruik van dit product verduidelijkt. Hierbij ligt de nadruk op het autonome gebruik en de integratie in het dagelijkse leven van de gebruiker. 
-
+<p align="center">
+  <img src="img/Storyboard.jpg" width="100%">
+</p>
 
 
 
