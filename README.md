@@ -17,20 +17,10 @@ Het onderzoek werd uitgevoerd op basis van het Triple Diamond-model. Dit stappen
 
 Tijdens de eerste testwave werden interviews (N=5) uitgevoerd, waarbij gepolst werd naar het gebruik van een interface, en hoe deze er mogelijk uit kan zien. Ook werd gevraagd aan het zorgpersoneel naar hun mogelijkheid tot het geven van feedback. 
 
-Bij de gebruikerstesten uit wave twee (N=3) 
+Bij de gebruikerstesten uit wave twee (N=3) werd gepeild naar de archetypes waarop het concept gebaseerd zou kunnen worden. Ook werden verschillende manieren overlopen waarop de aandacht getrokken kan worden, wanneer een boodschap klaarstaat om af te spelen, zoals licht en geluid. 
 
+Aan de hand van de bevindingen uit deze fase werd een eerste high fidelity prototype ontworpen, die dient als basis tijdens de volgende stappen in het ontwerpproces. 
 
-gaven mee dat het product in de vorm van een oude radio of fotokader het beste idee was. De lichtbron mag licht pulseren bij een aankomende boodschap, en de kleur is best aanpasbaar naar persoonlijke voorkeur. Een herkenbaar deuntje aan het begin van elke boodschap blijkt ook een goed idee te zijn. 
-Aan de hand van deze bevindingen werd een eerste high fidelity prototype ontworpen, die dient als basis tijdens de volgende stappen in het ontwerpproces. 
-
-
-
-- Geannoteerde hero sketches/renders/images, zoals bijvoorbeeld.
-<p align="center">
-  <img src="img/hero_example.png" width="100%">
-</p>
-
-Maak gebruik van bronverwijzingen bij claims die je maakt (vb. een stelling als *"Slaapregressie bij jonge kinderen vormt een terugkerend probleem voor gezinnen."*) ([zie APA stijl](https://www.scribbr.nl/category/apa-stijl/)). Zoals bijvoorbeeld (Thomas & Ritter, 2022) [^1] .    
 
 ## Inhoudstafel
 
