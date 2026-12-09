@@ -27,6 +27,10 @@ In de eerste wave werden semigestructureerde interviews (N=5) uitgevoerd, waarbi
 
 *Foto van Prototype 1* 
 
+Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in welke mate zij het zien zitten feedback te geven over het welzijn van de bewoner. Aan de hand van een knop aan de achterkant van het product, wordt de feedback automatisch doorgestuurd naar de app, en dus naar familie. Aangezien deze handeling geen extra werkdruk mag opleggen, moet de knop simpel te gebruiken zijn. Hiervoor werden verschillende draai- en drukknoppen aangereikt, waarbij het zorgersoneel aan één soort voorkeur moest geven. 
+
+*Foto van knoppen* 
+
 ### Wave 2
 
 
