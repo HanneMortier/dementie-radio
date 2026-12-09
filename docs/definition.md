@@ -13,7 +13,9 @@ In deze fase onderzoeken we hoe we het gekozen idee uit de discovery-fase kunnen
 - Welke elementen rond persoonlijke voorkeuren zijn best aanpasbaar in de app? 
 - ???
 ## Materiaal & methoden
-Allereerst werd een storyboard gemaakt, om een beeld te schetsen van het gebruik en het doel te visualiseren. 
+Allereerst werd een storyboard gemaakt. Aan de hand van een visualisatie van mogelijke interacties tussen de persoon met dementie, hun familie en de *Dementieradio*, wordt het gebruik van dit product verduidelijkt. Hierbij ligt de nadruk op het autonome gebruik en de integratie in het dagelijkse leven van de gebruiker. 
+
+
 
 
 Om de vernoemde onderzoeksvragen te kunnen beantwoorden, werden verschillende prototypes gemaakt. Gedurende de eerste wave werd vooral gepolst naar de visie, ideeën en reacties op het eerste ontwerp. Ook werd een display voorgesteld, met foto's en een mogelijke planning. Daarnaast werd rekening gehouden met het zorgpersoneel en hun eventuele wensen. Tijdens wave 2 werden mogelijke producten voorgesteld, waarop het ontwerp gebaseerd kan worden. Hierbij werd gebruikgemaakt van standaard interfaces, een LED-strip en een ingesproken boodschap.
