@@ -23,10 +23,14 @@ Deze fase werd opgedeeld in twee waves, waarin verschillende zaken onderzocht we
 Om deze interviews steeds in goede banen te laten leiden, werden protocollen opgesteld. 
 
 ### Wave 1 
-In de eerste wave werd vooral gepolst naar visie, ideeën en reacties op het eerste prototype. Hierbij werd gevraagd naar herkenbare archetypes waarop het concept gebaseerd kan worden. 
-Ook werden mogelijke interfaces voorgesteld, waarbij gekeken werd naar onder andere schermgrootte en een mogelijke planning. 
+In de eerste wave werden semigestructureerde interviews (N=5) uitgevoerd, waarbij vooral werd afgetoetst waartoe de familie van de persoon met dementie bereid was, zoals het doorgeven van foto's en spraakberichten. Daarna werd een eerste prototype voorgesteld, met uitleg over het voorlopige idee. Ook werd gevraagd naar andere herkenbare archetypes waarop het concept gebaseerd kan worden, ter voorbereiding voor wave twee. Als laatste volgde de interface; eerst werd gevraagd naar de meerwaarde. Daarna werden PowerPoint-dia's met portret- en natuurfoto's, en mogelijke planningsindelingen voorgesteld aan de hand van een gsm die aan het prototype was vastgemaakt ter visualisatie. 
 
-Om de vernoemde onderzoeksvragen te kunnen beantwoorden, werden verschillende prototypes gemaakt. Gedurende de eerste wave werd vooral gepolst naar de visie, ideeën en reacties op het eerste ontwerp. Ook werd een display voorgesteld, met foto's en een mogelijke planning. Daarnaast werd rekening gehouden met het zorgpersoneel en hun eventuele wensen. Tijdens wave 2 werden mogelijke producten voorgesteld, waarop het ontwerp gebaseerd kan worden. Hierbij werd gebruikgemaakt van standaard interfaces, een LED-strip en een ingesproken boodschap.
+*Foto van Prototype 1* 
+
+### Wave 2
+
+
+Tijdens wave 2 werden mogelijke producten voorgesteld, waarop het ontwerp gebaseerd kan worden. Hierbij werd gebruikgemaakt van standaard interfaces, een LED-strip en een ingesproken boodschap.
 
 
 Hoe onderzocht je dit? Wees volledig.  
