@@ -32,9 +32,8 @@ Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in 
 *Foto van knoppen* 
 
 ### Wave 2
-
-
-Tijdens wave 2 werden mogelijke producten voorgesteld, waarop het ontwerp gebaseerd kan worden. Hierbij werd gebruikgemaakt van standaard interfaces, een LED-strip en een ingesproken boodschap.
+Tijdens wave 2 werden gebruikerstesten (N=3) uitgevoerd. Hierbij werden mogelijke producten voorgesteld, waarop het ontwerp gebaseerd kan worden, zoals een telefoon en een fotokader. Hierbij werd gebruikgemaakt van standaard interfaces, een LED-strip en een ingesproken boodschap. 
+De testen werden als volgt uitgevoerd: eerst maakten we kort kennis met de gebruiker en 
 
 
 Hoe onderzocht je dit? Wees volledig.  
