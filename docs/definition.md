@@ -31,7 +31,7 @@ In de eerste wave werden semigestructureerde interviews uitgevoerd, gebaseerd op
     <img src="../img/Radio_Prototype_1.jpeg" alt="tijdlijn" width="100%">
 </p>
 
-Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in welke mate zij het zien zitten feedback te geven over het welzijn van de bewoner. Aan de hand van een knop aan de achterkant van het product, wordt de feedback automatisch doorgestuurd naar de app, en dus naar familie. Aangezien deze handeling geen extra werkdruk mag opleggen, moet de knop simpel te gebruiken zijn. Hiervoor werden verschillende draai- en drukknoppen aangereikt, waarbij het zorgersoneel aan één soort voorkeur moest geven. 
+Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in welke mate zij het zien zitten feedback te geven over het welzijn van de bewoner. Aan de hand van een knop aan de achterkant van het product, wordt de feedback automatisch doorgestuurd naar de app, en dus naar familie. Aangezien deze handeling geen extra werkdruk mag opleggen, moet de knop simpel te gebruiken zijn. Hiervoor werden verschillende draai- en drukknoppen aangereikt, waarbij het zorgpersoneel aan één soort voorkeur moest geven. 
 
 <p align="center">
 <img src="../img/1 drukknop.jpg" width="32%">
@@ -44,7 +44,7 @@ Tijdens wave 2 werden gebruikerstesten uitgevoerd, gebaseerd op het bijbehorende
 Om het concept te visualiseren, werd gebruikgemaakt van standaard interfaces, een LED-strip en een persoonlijke boodschap die vooraf werd ingesproken door een familielid of het zorgpersoneel. 
 
 De testen verliepen als volgt: eerst maakten we kort kennis met de gebruiker en het aanwezige familielid. Vervolgens werd een prototype op een geschikte plaats in de ruimte opgesteld, niet ver van de gebruiker, zodat het bereikbaar was. Daarna verstopten we ons op een plaats vanwaar we de gebruiker goed konden zien en horen, zonder zelf zichtbaar te zijn. Op die manier konden we de spontane reacties van de gebruiker observeren. 
-Nadat de drie prototypes werden voorgesteld, volgde een interview waarbij gepolst werd naar onder andere de pulsatie en het kleur van het licht, het geluidsvolume van de boodschap en eventuele andere opmerkingen. 
+Nadat de drie prototypes werden voorgesteld, volgde een interview waarbij gepolst werd naar onder andere de pulsatie en de kleur van het licht, het geluidsvolume van de boodschap en eventuele andere opmerkingen. 
 
 <p align="center">
 <img src="../img/Test fotokader.png" width="32%">
@@ -70,8 +70,11 @@ Het zorgpersoneel verklaarde geen extra werkdruk te ervaren, feedback door te st
 
 ### Wave 2 (N = 3) 
 Zoals eerder vernoemd werden tijdens de gebruikerstesten de drie prototypes voorgelegd aan de bewoners. 
+
 **Telefoon**: Hoewel dit archetype wel herkend werd door alle bewoners, hadden de meesten veel moeite met het gebruik; eerst wist men niet wat te doen. Later dacht men aan het bellen te zijn met de persoon die de boodschap had ingesproken. Het product ging helemaal op in de omgeving, maar hierdoor ook de LED-strip; zelfs sterke lichtpulsaties trokken niet genoeg aandacht. 
+
 **Radio**: Dit product werd ook niet als storend beschouwd, maar sprong wel genoeg uit in de omgeving om de aandacht te trekken wanneer de lichtjes brandden. De boodschap werd steeds goed ontvangen. 
+
 **Fotokader**: Hieraan werd voorkeur gegeven, behalve door één bewoner, die slechtziend is. Één respondent vroeg hierbij specifiek naar de mogelijkheid tot het doorsturen van video's naar het product. 
 
 Na de gebruikerstesten werden nog vragen gesteld rond licht en geluid. Hieruit bleek dat het licht niet te fel mag zijn, en de pulsatie enkel nodig is net voor een boodschap afgespeeld wordt. Het geluidsvolume van de boodschap moet luid genoeg staan, zodat het volledig helder en duidelijk overkomt. Sommigen gaven de voorkeur aan een beltoon die de start van een boodschap aangeeft, vooral wanneer men niet goed meer ziet. 
