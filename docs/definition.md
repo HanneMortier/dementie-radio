@@ -1,7 +1,7 @@
 [← Terug naar hoofdpagina](../README.md)
 
 # Definition
-Max. 1000 woorden.    
+Max. 1000 woorden.
 Maak voldoende gebruik van schematische/grafische weergaves en tabellen.
 ## Doestellingen 
 In deze fase onderzoeken we hoe we het gekozen idee uit de discovery-fase kunnen uitwerken tot een concreet concept. Het doel is een product te ontwikkelen dat bewoners met dementie in een woonzorgcentrum verbindt met hun familie op die momenten wanneer zij niet fysiek bij elkaar kunnen zijn. Hierbij zoeken we antwoorden op volgende vragen:
