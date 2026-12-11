@@ -30,7 +30,11 @@ In de eerste wave werden semigestructureerde interviews (N=5) uitgevoerd, gebase
 
 Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in welke mate zij het zien zitten feedback te geven over het welzijn van de bewoner. Aan de hand van een knop aan de achterkant van het product, wordt de feedback automatisch doorgestuurd naar de app, en dus naar familie. Aangezien deze handeling geen extra werkdruk mag opleggen, moet de knop simpel te gebruiken zijn. Hiervoor werden verschillende draai- en drukknoppen aangereikt, waarbij het zorgersoneel aan één soort voorkeur moest geven. 
 
-*Foto van knoppen* (1 drukknop, 3 drukknoppen, draaiknop)
+<p align="center">
+<img src="../img/1 drukknop.jpg" width="32%">
+<img src="../img/3 drukknoppen.jpg" width="32%">
+<img src="../img/Draaiknop.jpg" width="32%">
+</p>
 
 ### Wave 2
 Tijdens wave 2 werden gebruikerstesten (N=3) uitgevoerd, gebaseerd op het bijbehorende protocol *(verwijzing naar protocol)*. Hierbij werden drie verschillende mogelijke producten voorgesteld waarop het ontwerp gebaseerd kan worden; een telefoon, een fotokader en de radio uit de eerste testen. 
@@ -42,6 +46,12 @@ De testen verliepen als volgt: eerst maakten we kort kennis met de gebruiker en 
 Nadat de drie prototypes werden voorgesteld, volgde een interview waarbij gepolst werd naar onder andere de pulsatie en het kleur van het licht, het geluidsvolume van de boodschap en eventuele andere opmerkingen. 
 
 *Foto's van de interviews*
+
+<p align="center">
+<img src="../img/Test fotokader.png" width="32%">
+<img src="../img/Test telefoon.png" width="32%">
+<img src="" width="32%">
+</p>
 
 Na het uitvoeren van de testen werden per wave rapporten opgesteld waarin de feedback van de gebruikers, familieleden en zorgpersoneel werd verzameld, geanalyseerd en samengevoegd tot de belangrijkste inzichten. Deze werden in de respectievelijke rapporten opgenomen. 
 
