@@ -86,17 +86,9 @@ Voor meer informatie, bekijk de rapporten van beide waves:
 * [Rapport Wave 2](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQChx2mNjg5uQK47PHmgJbRHAZaJYuK2vvSARz97Xlj7lLg?e=wMdVca)
 
 ## Conclusies & implicaties
-Uit de resultaten van de twee waves volgt dat het ontwerp moet voldoen aan volgende zaken: 
-* Een grote display met minimalistische invulling; 
-* De planning is een optionele module waarvoor familie kan kiezen, naast foto's als invulling van de display; 
-* Zorgpersoneel kan het welzijn van de bewoner aan de hand van gradaties doorgeven aan familie; 
-* Een automatische bevestiging wordt weergegeven in de app wanneer de bewoner een boodschap heeft ontvangen. Ook de reactie hierop wordt doorgestuurd; 
-* Het silhouet van het product wordt gebaseerd op het archetype van een radio; 
-* In de app kunnen instellingen als lichtkleur, lichtsterkte en geluidssterkte ingesteld worden; 
-* Zowel foto's als video's kunnen doorgestuurd worden naar de bewoner; 
-* Zacht pulserende lichtjes mogen enkel gebruikt worden wanneer een boodschap klaarstaat. 
+Uit de resultaten van de twee waves volgt dat het ontwerp aan verschillende voorwaarden moet voldoen om aan de noden tegemoet te komen van de bewoner, maar ook van de familie en het zorgpersoneel. Zo moet het product een voldoende grote display hebben met minimalistische vormgeving, waarop foto's kunnen worden weergegeven. Daarnaast wordt de planning als optionele module aangereikt, zodat familie zelf kan beslissen of ze deze functie al dan niet willen. Het zorgpersoneel kan aan de hand van verschillende gradaties in de vorm van knoppen het welzijn van de bewoner doorgeven aan familie. Wanneer een boodschap is afgespeeld, wordt een automatische bevestiging van ontvangst weergegeven in de app, samen met de reactie van de bewoner. Op vlak van vormgeving wordt het product gebaseerd op het archetype van een radio. In de app kunnen ook lichtkleur, lichtsterkte en geluidssterkte ingesteld worden. Daarnaast kan familie zowel foto's als video's doorsturen naar de bewoner. Het licht is statisch, en mag enkel zacht pulseren wanneer een boodschap klaarstaat om af te spelen.  
 
-Ter afwerking van de Definition-fase werd een prototype gemaakt, waarin alle feedback geïntegreerd werd. Dit dient als een samenvatting van het eerste semester, en biedt het een functionele basis voor de volgende fase. 
+Ter afwerking van de Definition-fase werd een prototype gemaakt, waarin al deze voorwaarden zo goed mogelijk geïntegreerd werden. Het vormt een synthese van het ontwerpproces uit het eerste semester, en biedt zo een functionele basis voor de verdere uitwerking in de volgende fase. 
 
  *(foto's)*
 
