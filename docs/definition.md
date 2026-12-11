@@ -32,8 +32,15 @@ Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in 
 *Foto van knoppen* 
 
 ### Wave 2
-Tijdens wave 2 werden gebruikerstesten (N=3) uitgevoerd. Hierbij werden mogelijke producten voorgesteld, waarop het ontwerp gebaseerd kan worden, zoals een telefoon en een fotokader. Hierbij werd gebruikgemaakt van standaard interfaces, een LED-strip en een ingesproken boodschap. 
-De testen werden als volgt uitgevoerd: eerst maakten we kort kennis met de gebruiker en 
+Tijdens wave 2 werden gebruikerstesten (N=3) uitgevoerd. Hierbij werden drie verschillende mogelijke producten voorgesteld waarop het ontwerp gebaseerd kan worden; een telefoon, een fotokader en de radio uit de eerste testen. 
+Om het concept te visualiseren, werd gebruikgemaakt van standaard interfaces, een LED-strip en een persoonlijke boodschap die vooraf werd ingesproken door een familielid of het zorgpersoneel. 
+
+*Foto's van telefoon, fotokader en radio* 
+
+De testen verliepen als volgt: eerst maakten we kort kennis met de gebruiker en het aanwezige familielid. Vervolgens werd een prototype op een geschikte plaats in de ruimte opgesteld, niet ver van de gebruiker, zodat het bereikbaar was. Daarna verstopten we ons op een plaats vanwaar we de gebruiker goed konden zien en horen, zonder zelf zichtbaar te zijn. Op die manier konden we de spontane reacties van de gebruiker observeren. 
+Nadat de drie prototypes werden voorgesteld, volgde een interview waarbij gepolst werd naar onder andere de pulsatie en het kleur van het licht, het geluidsvolume van de boodschap en eventuele andere opmerkingen. 
+
+*Foto's van de interviews*
 
 
 Hoe onderzocht je dit? Wees volledig.  
