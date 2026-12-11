@@ -28,6 +28,10 @@ In de eerste wave werden semigestructureerde interviews uitgevoerd, gebaseerd op
 *Foto van Prototype 1* 
 *Foto van een interface?*
 
+<p align="center">
+    <img src="../img/Radio_Prototype_1.jpeg" alt="tijdlijn" width="100%">
+</p>
+
 Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in welke mate zij het zien zitten feedback te geven over het welzijn van de bewoner. Aan de hand van een knop aan de achterkant van het product, wordt de feedback automatisch doorgestuurd naar de app, en dus naar familie. Aangezien deze handeling geen extra werkdruk mag opleggen, moet de knop simpel te gebruiken zijn. Hiervoor werden verschillende draai- en drukknoppen aangereikt, waarbij het zorgersoneel aan één soort voorkeur moest geven. 
 
 <p align="center">
@@ -44,8 +48,6 @@ Om het concept te visualiseren, werd gebruikgemaakt van standaard interfaces, ee
 
 De testen verliepen als volgt: eerst maakten we kort kennis met de gebruiker en het aanwezige familielid. Vervolgens werd een prototype op een geschikte plaats in de ruimte opgesteld, niet ver van de gebruiker, zodat het bereikbaar was. Daarna verstopten we ons op een plaats vanwaar we de gebruiker goed konden zien en horen, zonder zelf zichtbaar te zijn. Op die manier konden we de spontane reacties van de gebruiker observeren. 
 Nadat de drie prototypes werden voorgesteld, volgde een interview waarbij gepolst werd naar onder andere de pulsatie en het kleur van het licht, het geluidsvolume van de boodschap en eventuele andere opmerkingen. 
-
-*Foto's van de interviews*
 
 <p align="center">
 <img src="../img/Test fotokader.png" width="32%">
