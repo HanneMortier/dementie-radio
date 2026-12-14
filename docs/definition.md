@@ -27,8 +27,8 @@ In de eerste wave werden semigestructureerde interviews uitgevoerd, gebaseerd op
     <img src="../img/Radio_Prototype_1.jpeg" alt="tijdlijn" width="100%">
 </p>
 <p align="center">
-<img src="../img/display klein.png" width="50%">
-<img src="../img/display groot.png" width="50%">
+<img src="../img/display klein.png" width="45%">
+<img src="../img/display groot.png" width="45%">
 </p>
 
 
@@ -102,8 +102,8 @@ Uit de resultaten van de twee waves volgt dat het ontwerp aan verschillende voor
 Ter afwerking van de Definition-fase werd een prototype gemaakt, waarin al deze voorwaarden zo goed mogelijk geïntegreerd werden. Het vormt een synthese van het ontwerpproces uit het eerste semester, en biedt zo een functionele basis voor de verdere uitwerking in de volgende fase. 
 
 <p align="center">
-<img src="../img/voorkant definitief.jpeg" width="50%">
-<img src="../img/achterkant definitief.jpeg" width="50%">
+<img src="../img/voorkant definitief.jpeg" width="45%">
+<img src="../img/achterkant definitief.jpeg" width="45%">
 </p>
 
  >[!IMPORTANT] 
