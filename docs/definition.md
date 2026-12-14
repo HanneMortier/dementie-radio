@@ -1,8 +1,6 @@
 [← Terug naar hoofdpagina](../README.md)
 
 # Definition
-Max. 1000 woorden.
-Maak voldoende gebruik van schematische/grafische weergaves en tabellen.
 ## Doestellingen 
 In deze fase onderzoeken we hoe we het gekozen idee uit de discovery-fase kunnen uitwerken tot een concreet concept. Het doel is een product te ontwikkelen dat bewoners met dementie in een woonzorgcentrum verbindt met hun familie op die momenten wanneer zij niet fysiek bij elkaar kunnen zijn. Hierbij zoeken we antwoorden op volgende vragen:
 
@@ -25,23 +23,33 @@ Om deze interviews steeds in goede banen te laten leiden, werden protocollen opg
 ### Wave 1 (N = 5)
 In de eerste wave werden semigestructureerde interviews uitgevoerd, gebaseerd op het vooraf opgestelde [Protocol](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQBur7VOACGSRJlw2dQxZ3maARIdayRUq70Vt1tlEX5Ur9k?e=NiZZBx). Hierbij werd vooral afgetoetst waartoe de familie van de persoon met dementie bereid was, zoals het doorgeven van foto's en spraakberichten. Vervolgens werd een eerste prototype voorgesteld, met uitleg over het voorlopige idee. Ook werd gevraagd naar andere herkenbare archetypes waarop het concept gebaseerd kan worden, ter voorbereiding van wave twee. Als laatste volgde de interface; eerst werd gevraagd naar de meerwaarde. Daarna werden PowerPoint-dia's met portret- en natuurfoto's, en mogelijke planningsindelingen voorgesteld aan de hand van een gsm die aan het prototype was vastgemaakt ter visualisatie. 
 
-*Foto van een interface?*
-
 <p align="center">
     <img src="../img/Radio_Prototype_1.jpeg" alt="tijdlijn" width="100%">
 </p>
+<p align="center">
+<img src="../img/display klein.png" width="50%">
+<img src="../img/display groot.png" width="50%">
+</p>
+
+
 
 Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in welke mate zij het zien zitten feedback te geven over het welzijn van de bewoner. Aan de hand van een knop aan de achterkant van het product, wordt de feedback automatisch doorgestuurd naar de app, en dus naar familie. Aangezien deze handeling geen extra werkdruk mag opleggen, moet de knop simpel te gebruiken zijn. Hiervoor werden verschillende draai- en drukknoppen aangereikt, waarbij het zorgpersoneel aan één soort voorkeur moest geven. 
 
 <p align="center">
-<img src="../img/1 drukknop.jpg" width="32%">
-<img src="../img/3 drukknoppen.jpg" width="32%">
-<img src="../img/Draaiknop.jpg" width="32%">
+<img src="../img/1 drukknop.jpeg" width="32%">
+<img src="../img/3 drukknoppen.jpeg" width="32%">
+<img src="../img/draaiknop.jpeg" width="32%">
 </p>
 
 ### Wave 2 (N = 3)
 Tijdens wave 2 werden gebruikerstesten uitgevoerd, gebaseerd op het bijbehorende [Protocol](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQCmav5dL-RDR6BKGFCJ2QHSAUzV9kDXH1EidWVB6b0tNGA?e=gtR4Ms). Hierbij werden drie verschillende mogelijke producten voorgesteld waarop het ontwerp gebaseerd kan worden; een telefoon, een fotokader en de radio uit de eerste testen. 
 Om het concept te visualiseren, werd gebruikgemaakt van standaard interfaces, een LED-strip en een persoonlijke boodschap die vooraf werd ingesproken door een familielid of het zorgpersoneel. 
+
+<p align="center">
+<img src="../img/prototype telefoon.jpeg" width="32%">
+<img src="../img/radio met groter scherm.jpeg" width="32%">
+<img src="" width="32%">
+</p>
 
 De testen verliepen als volgt: eerst maakten we kort kennis met de gebruiker en het aanwezige familielid. Vervolgens werd een prototype op een geschikte plaats in de ruimte opgesteld, niet ver van de gebruiker, zodat het bereikbaar was. Daarna verstopten we ons op een plaats vanwaar we de gebruiker goed konden zien en horen, zonder zelf zichtbaar te zijn. Op die manier konden we de spontane reacties van de gebruiker observeren. 
 Nadat de drie prototypes werden voorgesteld, volgde een interview waarbij gepolst werd naar onder andere de pulsatie en de kleur van het licht, het geluidsvolume van de boodschap en eventuele andere opmerkingen. 
@@ -93,7 +101,10 @@ Uit de resultaten van de twee waves volgt dat het ontwerp aan verschillende voor
 
 Ter afwerking van de Definition-fase werd een prototype gemaakt, waarin al deze voorwaarden zo goed mogelijk geïntegreerd werden. Het vormt een synthese van het ontwerpproces uit het eerste semester, en biedt zo een functionele basis voor de verdere uitwerking in de volgende fase. 
 
- *(foto's)*
+<p align="center">
+<img src="../img/voorkant definitief.jpeg" width="50%">
+<img src="../img/achterkant definitief.jpeg" width="50%">
+</p>
 
  >[!IMPORTANT] 
 > Design Requirements:
