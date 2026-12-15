@@ -5,6 +5,14 @@
 Het doel van de discovery-fase is om een helder beeld te krijgen van dementie en de impact daarvan op het dagelijks leven. Hierbij onderzoeken we de mogelijkheden en beperkingen van mensen met dementie, evenals de oorzaken van onrust. Hierbij gaan we na op welke manieren deze onrust kan worden voorkomen of weggenomen.
 
 Naast de persoon met dementie betrekken we hierbij ook de familie en het zorgpersoneel. Er wordt gepeild naar de uitdagingen die zij door dementie ervaren en de manier waarop zij daarmee omgaan.
+
+In deze fase proberen we dus een antwoord te krijgen op volgende onderzoeksvragen:
+
+* Hoe kunnen we de familie naar de persoon met dementie in het woonzorgcentrum brengen zonder dat zij fysiek aanwezig zijn?
+* Wat is dementie?
+* Wat is de impact van dementie op het dagelijks leven?
+* In welke mate sluiten bestaande technologische oplossingen aan bij de noden van de mensen met dementie?
+
 ## Materiaal & methoden
 **1. Literatuurstudie (N=5)**: Door middel van een literatuurstudie werd onderzocht wat dementie precies inhoudt en welke problematiek hiermee gepaard gaat.
 
