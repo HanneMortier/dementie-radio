@@ -18,6 +18,7 @@ Allereerst werd een storyboard gemaakt. Aan de hand van een visualisatie van mog
 </p> 
 
 Daarna werd de fase opgedeeld in twee waves, waarin verschillende zaken onderzocht werden. Zo kan een breder overzicht gehouden worden over het ontwerpproces. In beide fasen werden low fidelity prototypes gemaakt om deze tijdens interviews voor te leggen aan de doelgroep. 
+
 Om deze interviews steeds in goede banen te laten leiden, werden protocollen opgesteld. 
 
 ### Wave 1 (N = 5)
@@ -31,8 +32,6 @@ In de eerste wave werden semigestructureerde interviews uitgevoerd, gebaseerd op
 <img src="../img/display groot.png" width="45%">
 </p>
 
-
-
 Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in welke mate zij het zien zitten feedback te geven over het welzijn van de bewoner. Aan de hand van een knop aan de achterkant van het product, wordt de feedback automatisch doorgestuurd naar de app, en dus naar familie. Aangezien deze handeling geen extra werkdruk mag opleggen, moet de knop simpel te gebruiken zijn. Hiervoor werden verschillende draai- en drukknoppen aangereikt, waarbij het zorgpersoneel aan één soort voorkeur moest geven. 
 
 <p align="center">
@@ -43,6 +42,7 @@ Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in 
 
 ### Wave 2 (N = 5)
 Tijdens wave 2 werden gebruikerstesten uitgevoerd, gebaseerd op het bijbehorende [Protocol](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQCmav5dL-RDR6BKGFCJ2QHSAUzV9kDXH1EidWVB6b0tNGA?e=gtR4Ms). Hierbij werden drie verschillende mogelijke producten voorgesteld waarop het ontwerp gebaseerd kan worden; een telefoon, een fotokader en de radio uit de eerste testen. 
+
 Om het concept te visualiseren, werd gebruikgemaakt van standaard interfaces, een LED-strip en een persoonlijke boodschap die vooraf werd ingesproken door een familielid of het zorgpersoneel. 
 
 <p align="center">
@@ -52,6 +52,7 @@ Om het concept te visualiseren, werd gebruikgemaakt van standaard interfaces, ee
 </p>
 
 De testen verliepen als volgt: eerst maakten we kort kennis met de gebruiker en het aanwezige familielid. Vervolgens werd een prototype op een geschikte plaats in de ruimte opgesteld, niet ver van de gebruiker, zodat het bereikbaar was. Daarna verstopten we ons op een plaats vanwaar we de gebruiker goed konden zien en horen, zonder zelf zichtbaar te zijn. Op die manier konden we de spontane reacties van de gebruiker observeren. 
+
 Nadat de drie prototypes werden voorgesteld, volgde een interview waarbij gepolst werd naar onder andere de pulsatie en de kleur van het licht, het geluidsvolume van de boodschap en eventuele andere opmerkingen. 
 
 <p align="center">
@@ -65,6 +66,7 @@ Na het uitvoeren van de testen werden per wave rapporten opgesteld waarin de fee
 ## Resultaten
 ### Wave 1 (N = 5) 
 Tijdens deze deelfase gaven alle respondenten aan open te staan voor het delen van foto's, muziek en boodschappen via een app, hoewel een familielid graag feedback wil krijgen na elke boodschap, om zeker te zijn dat deze goed is aangekomen. 
+
 Verder werden mogelijke displays besproken. Hierbij werd meegegeven dat men best met een simplistische interface werkt, eventueel met tekst die zeker groot genoeg staat. Een dagplanning bleek dus geen goed idee te zijn; men had meer baat bij een overzicht van de huidige en aankomende activiteit. Anderzijds gaven de afbeeldingen in combinatie met een bekende stem een zeer positief effect, zeker bij een slideshow aan foto's. 
 
 Het zorgpersoneel verklaarde geen extra werkdruk te ervaren, feedback door te sturen naar familie via een simpele knop. Ook gaven ze allemaal aan liefst met een gradatie aan welzijn te werken om aan te geven hoe de bewoner zich op dat moment voelt. Daarnaast werd voorkeur gegeven aan de drukknoppen. 
