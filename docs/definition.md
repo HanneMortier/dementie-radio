@@ -48,7 +48,7 @@ Om het concept te visualiseren, werd gebruikgemaakt van standaard interfaces, ee
 <p align="center">
 <img src="../img/prototype telefoon.jpeg" width="32%">
 <img src="../img/radio met groter scherm.jpeg" width="32%">
-<img src="" width="32%">
+<img src="../img/Prototype fotokader.jpg" width="32%">
 </p>
 
 De testen verliepen als volgt: eerst maakten we kort kennis met de gebruiker en het aanwezige familielid. Vervolgens werd een prototype op een geschikte plaats in de ruimte opgesteld, niet ver van de gebruiker, zodat het bereikbaar was. Daarna verstopten we ons op een plaats vanwaar we de gebruiker goed konden zien en horen, zonder zelf zichtbaar te zijn. Op die manier konden we de spontane reacties van de gebruiker observeren. 
@@ -103,7 +103,7 @@ Ter afwerking van de Definition-fase werd een prototype gemaakt, waarin al deze 
 
 <p align="center">
 <img src="../img/voorkant definitief.jpeg" width="45%">
-<img src="../img/achterkant definitief.jpeg" width="45%">
+<img src="../img/IMG_9068.jpeg" width="45%">
 </p>
 
  >[!IMPORTANT] 
