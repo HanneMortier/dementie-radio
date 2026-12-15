@@ -41,7 +41,7 @@ Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in 
 <img src="../img/draaiknop.jpeg" width="32%">
 </p>
 
-### Wave 2 (N = 3)
+### Wave 2 (N = 5)
 Tijdens wave 2 werden gebruikerstesten uitgevoerd, gebaseerd op het bijbehorende [Protocol](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQCmav5dL-RDR6BKGFCJ2QHSAUzV9kDXH1EidWVB6b0tNGA?e=gtR4Ms). Hierbij werden drie verschillende mogelijke producten voorgesteld waarop het ontwerp gebaseerd kan worden; een telefoon, een fotokader en de radio uit de eerste testen. 
 Om het concept te visualiseren, werd gebruikgemaakt van standaard interfaces, een LED-strip en een persoonlijke boodschap die vooraf werd ingesproken door een familielid of het zorgpersoneel. 
 
