@@ -53,4 +53,13 @@ Uit de literatuurstudie, benchmarking en interviews blijkt dat een gebrek aan he
 > Design Requirements:
 > - D1.5 Het product maakt contact met familie op afstand mogelijk zonder extra belasting voor de gebruiker
 
+## kritische reflectie
+De jury gaf na de pitch waardevolle feedback, waarbij volgende aandachtspunten naar voren kwamen: 
+
+* **meerwaarde verduidelijken**: Hoe onderscheidt ons concept zich concreet van bestaande oplossingen?
+* **verbinding**: Hoe brengt het product mensen concreet samen?
+* **reacties**: In hoeverre kan het product als beangstigend/ overweldigend ervaren worden door gebruikers?
+
+Deze inzichten vormen het vertrekpunt voor de definition-fase, waarin we de aandachtspunten gericht gaan onderzoeken bij gebruikers, families en zorgpersoneel.
+ 
 [← Methodologie](methodologie.md) · [Definition →](definition.md)   
