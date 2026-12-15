@@ -76,7 +76,7 @@ Het zorgpersoneel verklaarde geen extra werkdruk te ervaren, feedback door te st
 > - D2.3 De displayinterface kan aangepast worden naar de persoonlijke voorkeur van de gebruiker. 
 
 
-### Wave 2 (N = 3) 
+### Wave 2 (N = 5) 
 Zoals eerder vernoemd werden tijdens de gebruikerstesten de drie prototypes voorgelegd aan de bewoners. 
 
 **Telefoon**: Hoewel dit archetype wel herkend werd door alle bewoners, hadden de meesten veel moeite met het gebruik; eerst wist men niet wat te doen. Later dacht men aan het bellen te zijn met de persoon die de boodschap had ingesproken. Het product ging helemaal op in de omgeving, maar hierdoor ook de LED-strip; zelfs sterke lichtpulsaties trokken niet genoeg aandacht. 
