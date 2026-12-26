@@ -51,15 +51,15 @@ Uit de interviews kwamen enkele onderwerpen herhaaldelijk naar voren. Deze zijn 
 
 >[!IMPORTANT] 
 > Design Requirements:
-> - D1.3 Het product bevat geen knoppen, zodat zelfstandigheid wordt behouden zonder frustraties.
-> - D1.4 Geruststellende stemmen en muziek om onrust weg te nemen.
+> - D3.1 Het product bevat geen knoppen, zodat zelfstandigheid wordt behouden zonder frustraties.
+> - D2.1 Geruststellende stemmen en muziek om onrust weg te nemen.
 
 ## Conclusies & implicaties
 Uit de literatuurstudie, benchmarking en interviews blijkt dat een gebrek aan herkenbaarheid en een te hoge complexiteit de voornaamste knelpunten zijn. Dit leidt bij de gebruikers al snel tot frustraties en onrust. Dit maakt zelfstandig contact met familie niet mogelijk wanneer zij niet op bezoek kunnen komen. Dit bracht ons tot de volgende onderzoeksvraag: "Hoe kunnen we mensen met dementie in een woonzorgcentrum dichter bij hun familie brengen zonder dat zij fysiek aanwezig zijn?"
 
 >[!IMPORTANT] 
 > Design Requirements:
-> - D1.5 Het product maakt contact met familie op afstand mogelijk zonder extra belasting voor de gebruiker
+> - D2.2 Het product maakt contact met familie op afstand mogelijk zonder extra belasting voor de gebruiker
 
 ## kritische reflectie
 De jury gaf na de pitch waardevolle feedback, waarbij volgende aandachtspunten naar voren kwamen: 
