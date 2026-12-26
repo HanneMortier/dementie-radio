@@ -107,8 +107,4 @@ Ter afwerking van de Definition-fase werd een prototype gemaakt, waarin al deze 
 <img src="../img/IMG_9068.jpeg" width="45%">
 </p>
 
- >[!IMPORTANT] 
-> Design Requirements:
-> - D1.2 Het product heeft een herkenbare vormgeving met non-verbale communicatie. 
-
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   
