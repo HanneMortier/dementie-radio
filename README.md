@@ -22,6 +22,10 @@ Bij de gebruikerstesten uit wave twee (N=3) werd gepeild naar de archetypes waar
 Aan de hand van de bevindingen uit deze fase werd een eerste high fidelity prototype ontworpen, die dient als basis tijdens de volgende stappen in het ontwerpproces. 
 
 
+<p align="center">
+  <img src="img/tijdelijke render (AI).PNG" width="100%">
+</p>
+
 ## Inhoudstafel
 
 1. [Introductie](./docs/introductie.md)
