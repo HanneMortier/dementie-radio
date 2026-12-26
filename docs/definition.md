@@ -72,9 +72,9 @@ Het zorgpersoneel verklaarde geen extra werkdruk te ervaren, feedback door te st
 
 >[!IMPORTANT] 
 > Design Requirements:
-> - D2.1 Het product mag de werkdruk voor het zorgpersoneel niet verhogen. 
-> - D2.2 Het zorgpersoneel kan feedback doorgeven naar familie over het welzijn van de bewoner. 
-> - D2.3 De displayinterface kan aangepast worden naar de persoonlijke voorkeur van de gebruiker. 
+> - D1.3 Het product mag de werkdruk voor het zorgpersoneel niet verhogen. 
+> - D2.3 Het zorgpersoneel kan feedback doorgeven naar familie over het welzijn van de bewoner. 
+> - D2.4 De displayinterface kan aangepast worden naar de persoonlijke voorkeur van de gebruiker. 
 
 
 ### Wave 2 (N = 5) 
@@ -90,8 +90,8 @@ Na de gebruikerstesten werden nog vragen gesteld rond licht en geluid. Hieruit b
 
 >[!IMPORTANT] 
 > Design Requirements:
-> - D2.4 De tekst op de display is voldoende groot, zodat het vanop een afstand van 3 meter leesbaar is. 
-> - D2.5 Het waarnemen van een boodschap die klaarstaat mag geen onrust veroorzaken. 
+> - D3.2 De tekst op de display is voldoende groot, zodat het vanop een afstand van 3 meter leesbaar is. 
+> - D3.3 Het waarnemen van een boodschap die klaarstaat mag geen onrust veroorzaken. 
 
 Voor meer informatie, bekijk de rapporten van beide waves: 
 * [Rapport Wave 1](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQB54EYQbbnzTpKnH79VSpOPAQ8HDdky3ZZOHonmD1qvJHk?e=bmmLuZ)
@@ -109,10 +109,9 @@ Ter afwerking van de Definition-fase werd een prototype gemaakt, waarin al deze 
 
  >[!IMPORTANT] 
 > Design Requirements:
-> - D1.2 Het product heeft een herkenbare vormgeving met non-verbale communicatie.
-> - D2.2 Het zorgpersoneel kan feedback doorgeven naar familie over het welzijn van de bewoner. 
-> - D2.3 De displayinterface kan aangepast worden naar de persoonlijke voorkeur van de gebruiker. 
-> - D2.5 Het waarnemen van een boodschap die klaarstaat mag geen onrust veroorzaken. 
+> - D1.2 Het product heeft een herkenbare vormgeving met non-verbale communicatie. 
+> - D2.4 De displayinterface kan aangepast worden naar de persoonlijke voorkeur van de gebruiker. 
+> - D3.3 Het waarnemen van een boodschap die klaarstaat mag geen onrust veroorzaken. 
 
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   
