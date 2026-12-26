@@ -14,7 +14,7 @@ In deze fase onderzoeken we hoe we het gekozen idee uit de discovery-fase kunnen
 Allereerst werd een storyboard gemaakt. Aan de hand van een visualisatie van mogelijke interacties tussen de persoon met dementie, hun familie en de *Dementieradio*, wordt de bediening van dit product verduidelijkt. Hierbij ligt de nadruk op het autonome gebruik en de integratie in het dagelijkse leven van de gebruiker. 
 
 <p align="center">
-    <img src="../img/storyboard.jpg" alt="tijdlijn" width="100%">
+    <img src="../img/storyboard.jpg" width="100%">
 </p> 
 
 Daarna werd de fase opgedeeld in twee waves, waarin verschillende zaken onderzocht werden. Zo kan een breder overzicht gehouden worden over het ontwerpproces. In beide fasen werden low fidelity prototypes gemaakt om deze tijdens interviews voor te leggen aan de doelgroep. 
@@ -22,10 +22,10 @@ Daarna werd de fase opgedeeld in twee waves, waarin verschillende zaken onderzoc
 Om deze interviews steeds in goede banen te laten leiden, werden protocollen opgesteld. 
 
 ### Wave 1 (N = 5)
-In de eerste wave werden semigestructureerde interviews uitgevoerd, gebaseerd op het vooraf opgestelde [Protocol](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQBur7VOACGSRJlw2dQxZ3maARIdayRUq70Vt1tlEX5Ur9k?e=NiZZBx). Hierbij werd vooral afgetoetst waartoe de familie van de persoon met dementie bereid was, zoals het doorgeven van foto's en spraakberichten. Vervolgens werd een eerste prototype voorgesteld, met uitleg over het voorlopige idee. Ook werd gevraagd naar andere herkenbare archetypes waarop het concept gebaseerd kan worden, ter voorbereiding van wave twee. Als laatste volgde de interface; eerst werd gevraagd naar de meerwaarde. Daarna werden PowerPoint-dia's met portret- en natuurfoto's, en mogelijke planningsindelingen voorgesteld aan de hand van een gsm die aan het prototype was vastgemaakt ter visualisatie. 
+In de eerste wave werden semigestructureerde interviews uitgevoerd, gebaseerd op het vooraf opgestelde [protocol](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQBur7VOACGSRJlw2dQxZ3maARIdayRUq70Vt1tlEX5Ur9k?e=NiZZBx). Hierbij werd vooral afgetoetst waartoe de familie van de persoon met dementie bereid was, zoals het doorgeven van foto's en spraakberichten. Vervolgens werd een eerste prototype voorgesteld, met uitleg over het voorlopige idee. Ook werd gevraagd naar andere herkenbare archetypes waarop het concept gebaseerd kan worden, ter voorbereiding van wave twee. Als laatste volgde de interface; eerst werd gevraagd naar de meerwaarde. Daarna werden PowerPoint-dia's met portret- en natuurfoto's, en mogelijke planningsindelingen voorgesteld aan de hand van een gsm die aan het prototype was vastgemaakt ter visualisatie. 
 
 <p align="center">
-    <img src="../img/Radio_Prototype_1.jpeg" alt="tijdlijn" width="100%">
+    <img src="../img/Radio_Prototype_1.jpeg" width="100%">
 </p>
 <p align="center">
 <img src="../img/display klein.png" width="45%">
@@ -41,7 +41,7 @@ Ook het zorgpersoneel werd geïnterviewd, aangezien we te weten wilden komen in 
 </p>
 
 ### Wave 2 (N = 5)
-Tijdens wave 2 werden gebruikerstesten uitgevoerd, gebaseerd op het bijbehorende [Protocol](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQCmav5dL-RDR6BKGFCJ2QHSAUzV9kDXH1EidWVB6b0tNGA?e=gtR4Ms). Hierbij werden drie verschillende mogelijke producten voorgesteld waarop het ontwerp gebaseerd kan worden; een telefoon, een fotokader en de radio uit de eerste testen. 
+Tijdens wave 2 werden gebruikerstesten uitgevoerd, gebaseerd op het bijbehorende [protocol](https://ugentbe.sharepoint.com/:w:/t/course-1478567-group/IQCmav5dL-RDR6BKGFCJ2QHSAUzV9kDXH1EidWVB6b0tNGA?e=gtR4Ms). Hierbij werden drie verschillende mogelijke producten voorgesteld waarop het ontwerp gebaseerd kan worden; een telefoon, een fotokader en de radio uit de eerste testen. 
 
 Om het concept te visualiseren, werd gebruikgemaakt van standaard interfaces, een LED-strip en een persoonlijke boodschap die vooraf werd ingesproken door een familielid of het zorgpersoneel. 
 
@@ -56,9 +56,8 @@ De testen verliepen als volgt: eerst maakten we kort kennis met de gebruiker en 
 Nadat de drie prototypes werden voorgesteld, volgde een interview waarbij gepolst werd naar onder andere de pulsatie en de kleur van het licht, het geluidsvolume van de boodschap en eventuele andere opmerkingen. 
 
 <p align="center">
-<img src="../img/Test fotokader.png" width="32%">
-<img src="../img/Test telefoon.png" width="32%">
-<img src="" width="32%">
+<img src="../img/Test fotokader.png" width="45%">
+<img src="../img/Test telefoon.png" width="45%">
 </p>
 
 Na het uitvoeren van de testen werden per wave rapporten opgesteld waarin de feedback van de gebruikers, familieleden en zorgpersoneel werd verzameld, geanalyseerd en samengevoegd tot de belangrijkste inzichten. Deze werden in de respectievelijke rapporten opgenomen. 
