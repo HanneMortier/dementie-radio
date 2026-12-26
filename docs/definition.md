@@ -110,8 +110,5 @@ Ter afwerking van de Definition-fase werd een prototype gemaakt, waarin al deze 
  >[!IMPORTANT] 
 > Design Requirements:
 > - D1.2 Het product heeft een herkenbare vormgeving met non-verbale communicatie. 
-> - D2.4 De displayinterface kan aangepast worden naar de persoonlijke voorkeur van de gebruiker. 
-> - D3.3 Het waarnemen van een boodschap die klaarstaat mag geen onrust veroorzaken. 
-
 
 [← Discovery](discovery.md) · [Conclusie →](conclusie.md)   
