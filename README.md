@@ -17,7 +17,7 @@ Het onderzoek werd uitgevoerd op basis van het Triple Diamond-model. Dit stappen
 
 Tijdens de eerste testwave werden interviews (N=5) uitgevoerd, waarbij gepolst werd naar het gebruik van een interface, en hoe deze er mogelijk uit kan zien. Ook werd gevraagd aan het zorgpersoneel naar hun mogelijkheid tot het geven van feedback. 
 
-Bij de gebruikerstesten uit wave twee (N=3) werd gepeild naar de archetypes waarop het concept gebaseerd zou kunnen worden. Ook werden verschillende manieren overlopen waarop de aandacht getrokken kan worden, wanneer een boodschap klaarstaat om af te spelen, zoals licht en geluid. 
+Bij de gebruikerstesten uit wave twee (N=5) werd gepeild naar de archetypes waarop het concept gebaseerd zou kunnen worden. Ook werden verschillende manieren overlopen waarop de aandacht getrokken kan worden, wanneer een boodschap klaarstaat om af te spelen, zoals licht en geluid. 
 
 Aan de hand van de bevindingen uit deze fase werd een eerste high fidelity prototype ontworpen, die dient als basis tijdens de volgende stappen in het ontwerpproces. 
 
